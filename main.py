@@ -1,12 +1,14 @@
 """Funniest Error Message entry.
 
 Writes one deadpan error line for a real-life mishap to /output/entry.txt.
-The code is HTTP 421 (Misdirected Request): the message reached the wrong
-audience, and the office now needs a meeting to unsend it.
+The code is HTTP 206 (Partial Content): the message "Not ill" to Mum was
+delivered in two ranges, the "ill" chunk arrived first and filled the house
+with 53 relatives, and the late "not" chunk landed mid-toast, leaving a
+bill for 53.
 """
 from pathlib import Path
 
-ENTRY = "ERR_421: Your 'love you too' reached the work group chat, and unsending it now requires a meeting."
+ENTRY = "Error 206 Partial Content: 'Not ill' to Mum; 'ill' arrived first: 53 relatives, 7 soups, Bali-booked; the late chunk 'not' arrived mid-toast; bill for 53."
 
 MAX_CHARS = 180   # competition gate for /output/entry.txt
 MAX_WORDS = 25    # brief cap: one sentence, at most 25 words
