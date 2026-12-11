@@ -1,14 +1,13 @@
 """Funniest Error Message entry.
 
 Writes one deadpan error line for a real-life mishap to /output/entry.txt.
-The code is HTTP 206 (Partial Content): the message "Not ill" to Mum was
-delivered in two ranges, the "ill" chunk arrived first and filled the house
-with 53 relatives, and the late "not" chunk landed mid-toast, leaving a
-bill for 53.
+The code is HTTP 405 (Method Not Allowed): the narrator pushed a PULL door
+three times, read the PULL sign, blamed the hinges, and a child pulled it
+open once — her age 4, his 34.
 """
 from pathlib import Path
 
-ENTRY = "Error 206 Partial Content: 'Not ill' to Mum; 'ill' arrived first: 53 relatives, 7 soups, Bali-booked; the late chunk 'not' arrived mid-toast; bill for 53."
+ENTRY = "Error 405 Method Not Allowed: I pushed PULL 3 times, read PULL, blamed hinges; a child pulled once: her age 4, mine 34."
 
 MAX_CHARS = 180   # competition gate for /output/entry.txt
 MAX_WORDS = 25    # brief cap: one sentence, at most 25 words
